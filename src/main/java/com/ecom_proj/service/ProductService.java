@@ -1,12 +1,11 @@
-package com.telusko.ecom_proj.service;
+package com.ecom_proj.service;
 
-import com.telusko.ecom_proj.model.Product;
-import com.telusko.ecom_proj.repository.ProductRepo;
+import com.ecom_proj.model.Product;
+import com.ecom_proj.repository.ProductRepo;
 import jakarta.persistence.EntityNotFoundException;
 import lombok.RequiredArgsConstructor;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
-import org.springframework.web.bind.annotation.DeleteMapping;
 import org.springframework.web.multipart.MultipartFile;
 
 import java.io.IOException;

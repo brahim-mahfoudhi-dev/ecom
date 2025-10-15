@@ -1,7 +1,7 @@
-package com.telusko.ecom_proj.controller;
+package com.ecom_proj.controller;
 
-import com.telusko.ecom_proj.model.Product;
-import com.telusko.ecom_proj.service.ProductService;
+import com.ecom_proj.model.Product;
+import com.ecom_proj.service.ProductService;
 import jakarta.persistence.EntityNotFoundException;
 import lombok.RequiredArgsConstructor;
 import org.springframework.beans.factory.annotation.Autowired;

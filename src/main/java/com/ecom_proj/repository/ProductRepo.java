@@ -1,6 +1,6 @@
-package com.telusko.ecom_proj.repository;
+package com.ecom_proj.repository;
 
-import com.telusko.ecom_proj.model.Product;
+import com.ecom_proj.model.Product;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.data.jpa.repository.Query;
 import org.springframework.data.repository.query.Param;
